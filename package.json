@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2"
+  },
+  "name": "discordjs-templete",
+  "main": "src/index.js",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/utils/deploy.js"
+  }
+}
