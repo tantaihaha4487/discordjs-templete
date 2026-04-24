@@ -25,12 +25,12 @@ Minimal Discord.js v14 bot template for developers who want slash commands and e
 
 ## Tech Stack
 
-| Tool | Version | Why it's used |
-| :-- | :-- | :-- |
-| Node.js | 18+ | Runtime for the bot and command deploy script |
-| npm | latest | Default package manager used by this repository |
+| Tool       | Version | Why it's used                                    |
+| :--------- | :------ | :----------------------------------------------- |
+| Node.js    | 18+     | Runtime for the bot and command deploy script    |
+| npm        | latest  | Default package manager used by this repository  |
 | discord.js | 14.26.3 | Discord API client, gateway events, interactions |
-| dotenv | 17.4.2 | Loads bot credentials from `.env` |
+| dotenv     | 17.4.2  | Loads bot credentials from `.env`                |
 
 ---
 
@@ -38,11 +38,11 @@ Minimal Discord.js v14 bot template for developers who want slash commands and e
 
 ### Prerequisites
 
-| Requirement | Version / Link | Notes |
-| :-- | :-- | :-- |
-| Node.js | `18+` | Install with `nvm` below |
-| npm | bundled with Node.js | This project uses `npm` |
-| Discord Application | https://discord.com/developers/applications | Create bot, copy token, client ID, and test guild ID |
+| Requirement         | Version / Link                              | Notes                                                |
+| :------------------ | :------------------------------------------ | :--------------------------------------------------- |
+| Node.js             | `18+`                                       | Install with `nvm` below                             |
+| npm                 | bundled with Node.js                        | This project uses `npm`                              |
+| Discord Application | <https://discord.com/developers/applications> | Create bot, copy token, client ID, and test guild ID |
 
 ```bash
 nvm install 18
@@ -57,25 +57,25 @@ nvm use 18
 git clone https://github.com/tantaihaha4487/discordjs-templete.git
 ```
 
-2. Move into the project directory.
+1. Move into the project directory.
 
 ```bash
 cd discordjs-templete
 ```
 
-3. Install dependencies.
+1. Install dependencies.
 
 ```bash
 npm install
 ```
 
-4. Create your local environment file.
+1. Create your local environment file.
 
 ```bash
 cp .env.example .env
 ```
 
-5. Fill in `.env`.
+1. Fill in `.env`.
 
 ```env
 # Discord bot token from the Developer Portal
@@ -88,13 +88,13 @@ CLIENT_ID=your_application_client_id_here
 GUILD_ID=your_test_guild_id_here
 ```
 
-6. Deploy slash commands.
+1. Deploy slash commands.
 
 ```bash
 node src/utils/deploy.js
 ```
 
-7. Start the bot.
+1. Start the bot.
 
 ```bash
 npm start
@@ -130,11 +130,11 @@ Logged in as YourBotName#1234
 
 ## Environment Variables
 
-| Variable | Required | Default | Description |
-| :-- | :-- | :-- | :-- |
-| `BOT_TOKEN` 🔒 | Yes | None | Discord bot token used by `client.login()` |
-| `CLIENT_ID` | Yes | None | Discord application ID used when deploying commands |
-| `GUILD_ID` | Yes | None | Guild ID where slash commands are registered |
+| Variable       | Required | Default | Description                                         |
+| :------------- | :------- | :------ | :-------------------------------------------------- |
+| `BOT_TOKEN` 🔒 | Yes      | None    | Discord bot token used by `client.login()`          |
+| `CLIENT_ID`    | Yes      | None    | Discord application ID used when deploying commands |
+| `GUILD_ID`     | Yes      | None    | Guild ID where slash commands are registered        |
 
 ---
 
@@ -169,17 +169,6 @@ module.exports = async (interaction) => {
 ```
 
 Create a file inside `src/events/<eventName>/`, where the folder name matches the Discord.js event name. Files under `src/events/ready/` are registered with `client.once(...)`; all others use `client.on(...)`.
-
----
-
-## Contributing
-
-- Fork the repository and create a branch from `main`
-- Commit changes using Conventional Commits, for example `feat: add user info command`
-- Push your branch and open a pull request with a focused description
-- Keep changes scoped; split unrelated work into separate pull requests
-
-Please open an issue before submitting large changes.
 
 ---
 
