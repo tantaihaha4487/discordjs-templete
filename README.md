@@ -3,7 +3,7 @@
 Minimal Discord.js v14 bot template for developers who want slash commands and event handlers running in minutes.
 
 ![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933?style=flat-square&logo=node.js&logoColor=white)
-![Discord.js](https://img.shields.io/badge/discord.js-14.26.3-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Discord.js](https://img.shields.io/badge/discord.js-14.27.0-5865F2?style=flat-square&logo=discord&logoColor=white)
 ![License](https://img.shields.io/github/license/tantaihaha4487/discordjs-templete?style=flat-square)
 ![Stars](https://img.shields.io/github/stars/tantaihaha4487/discordjs-templete?style=flat-square)
 ![Last Commit](https://img.shields.io/github/last-commit/tantaihaha4487/discordjs-templete?style=flat-square)
@@ -29,7 +29,7 @@ Minimal Discord.js v14 bot template for developers who want slash commands and e
 | :--------- | :------ | :----------------------------------------------- |
 | Node.js    | 18+     | Runtime for the bot and command deploy script    |
 | npm        | latest  | Default package manager used by this repository  |
-| discord.js | 14.26.3 | Discord API client, gateway events, interactions |
+| discord.js | 14.27.0 | Discord API client, gateway events, interactions |
 | dotenv     | 17.4.2  | Loads bot credentials from `.env`                |
 
 ---
