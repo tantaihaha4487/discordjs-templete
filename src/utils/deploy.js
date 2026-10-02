@@ -1,5 +1,5 @@
-const { REST } = require("@discordjs/rest");
-const { Routes } = require("discord-api-types/v9");
+const { REST } = require("discord.js");
+const { Routes } = require("discord-api-types/v10");
 require("dotenv").config();
 const { BOT_TOKEN, CLIENT_ID, GUILD_ID } = process.env;
 const fs = require("fs");
